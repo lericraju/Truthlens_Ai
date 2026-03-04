@@ -1,0 +1,5 @@
+{
+  "name": "TruthLens AI",
+  "description": "A SaaS web application prototype to detect possible deepfake or AI-generated media.",
+  "requestFramePermissions": []
+}
